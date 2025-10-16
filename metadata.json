@@ -1,0 +1,7 @@
+{
+  "name": "LOST - School Lost & Found",
+  "description": "A vibrant and user-friendly school application to help the community report and find lost or found objects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

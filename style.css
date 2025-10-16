@@ -1,0 +1,7 @@
+/* Custom styles for the LOST application */
+.login-bg {
+  background-color: #f7fafc; /* neutral-100 */
+  background-image:
+    radial-gradient(circle at 100% 0%, #3498db33 0%, #f7fafc 40%),
+    radial-gradient(circle at 0% 100%, #2ecc7133 0%, #f7fafc 30%);
+}
